@@ -1,23 +1,20 @@
 # TRAVORA Malaysia EduTrip 2027 — Website
 
-Website statis untuk GitHub Pages. Seluruh file sudah berada di root repository (tanpa folder assets).
+Website statis untuk GitHub Pages. Semua file aset berada langsung di root repository (tanpa folder assets).
 
-## Isi file
-- `index.html` — struktur dan konten website
-- `style.css` — tampilan responsif
-- `script.js` — navigasi mobile
-- `eduact-logo.webp` — logo EduAct hasil crop dari logo pada poster yang dikirim
-- `travora-cover.webp` — poster utama
-- `travora-info.webp` — poster informasi program
+## Isi paket
+- `index.html` — halaman utama responsif
+- `travora-cover.webp` — poster/visual utama yang diberikan
+- `travora-program-poster.webp` — poster informasi program yang diberikan
+- `eduact-logo.png` — potongan logo EduAct dari logo pada poster yang tersedia
 
 ## Cara upload ke GitHub
-1. Ekstrak ZIP ini.
-2. Upload seluruh isi folder hasil ekstrak ke root repository GitHub (bukan foldernya).
-3. Buka **Settings → Pages**.
-4. Pada **Build and deployment**, pilih **Deploy from a branch**, branch `main`, folder `/ (root)`, lalu Save.
-5. Tunggu proses deployment selesai dan buka URL GitHub Pages repository.
+1. Buat repository baru (atau buka repository event TRAVORA).
+2. Ekstrak ZIP ini di komputer.
+3. Upload seluruh isi folder ini langsung ke root repository, bukan folder pembungkusnya.
+4. Buka **Settings → Pages**.
+5. Pada **Build and deployment**, pilih **Deploy from a branch**, branch `main`, folder `/ (root)`, lalu Save.
+6. Tunggu proses deployment selesai; buka URL GitHub Pages yang ditampilkan di halaman Settings → Pages.
 
-## Catatan konten
-- Bagian timeline dibuat sebagai elemen website agar tetap terbaca di HP.
-- Bagian Recap disiapkan sebagai placeholder untuk dokumentasi yang akan ditambahkan nanti.
-- Tautan Guidebook, Registration, dan Instagram memakai tautan yang diberikan.
+## Catatan aset
+File sumber yang dapat diakses pada percakapan ini berisi poster utama dan poster informasi program. Bagian timeline ditampilkan sebagai elemen web; file poster timeline terpisah dan file logo transparan asli tidak tersedia sebagai file terpisah, sehingga logo di paket ini dipotong dari logo yang tampil pada poster.
